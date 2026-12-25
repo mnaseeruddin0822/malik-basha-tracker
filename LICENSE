@@ -1,0 +1,9 @@
+Copyright (c) 2026 Task-Tracker Malik Basha. All rights reserved.
+
+This code and design are proprietary. No one may copy, change, publish,
+share, sell or reuse any part of them without written permission from the
+copyright holder. Being able to view this repository gives no such permission.
+
+Parts made by others keep their own licences:
+- backend.js includes the Firebase JavaScript SDK (Google LLC, Apache License 2.0)
+- fonts/ holds Barlow and Barlow Semi Condensed (see fonts/LICENSE)
