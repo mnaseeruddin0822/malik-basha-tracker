@@ -1,2 +1,2 @@
-/*! (c) 2026 Task-Tracker Malik Basha. All rights reserved. Copying or reuse is not allowed without written permission. */
+/*! (c) 2026 Task-Tracker. All rights reserved. Copying or reuse is not allowed without written permission. */
 window.TRACKER_CONFIG={apiKey:"AIzaSyB1ckZHhHY72k4CdntyxTwpLK0RuITP4xY",authDomain:"malik-basha-tracker.firebaseapp.com",projectId:"malik-basha-tracker",storageBucket:"malik-basha-tracker.firebasestorage.app",messagingSenderId:"188029227798",appId:"1:188029227798:web:891c2a785e8d5bbef57637"};
