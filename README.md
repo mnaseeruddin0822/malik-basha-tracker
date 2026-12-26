@@ -1,3 +1,3 @@
-# Task-Tracker Malik Basha
+# Moved
 
-The published files of a private task tracker. All rights reserved: see `LICENSE`.
+This tracker is now at https://mnaseeruddin0822.github.io/Task-Tracker/. These pages only forward old links.
